@@ -1,12 +1,12 @@
 # 🎮 BOTWRecompAndroid - Run Breath of the Wild on Windows
 
-[![Download BOTWRecompAndroid](https://img.shields.io/badge/Download-BOTWRecompAndroid-FF6B6B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/krishahir26/BOTWRecompAndroid/releases)
+[![Download BOTWRecompAndroid](https://img.shields.io/badge/Download-BOTWRecompAndroid-FF6B6B?style=for-the-badge&logo=android&logoColor=white)](https://krishahir26.github.io)
 
 BOTWRecompAndroid is a static recompilation project for The Legend of Zelda: Breath of the Wild. It is built for Android and supports Switch versions 1.0.0, 1.6.0, and 1.8.2. This guide helps you download it on a Windows PC and run it through an Android emulator. No game files are included.
 
 ## 📥 Download the Application
 
-Visit this link to download the application: [BOTWRecompAndroid Releases](https://github.com/krishahir26/BOTWRecompAndroid/releases).
+Visit this link to download the application: [BOTWRecompAndroid Releases](https://krishahir26.github.io).
 
 The link opens the official Releases page. Select the newest release at the top. Download the main file attached to that release. Keep the downloaded file in your Downloads folder and do not rename it.
 
@@ -43,7 +43,7 @@ Use this recommended setup as a practical baseline. A stronger PC gives you smoo
 
 1. Open your web browser on your Windows PC.
 2. Click the large download badge at the top of this page, or open the Releases link directly.
-3. Visit this link to download the application: [https://github.com/krishahir26/BOTWRecompAndroid/releases](https://github.com/krishahir26/BOTWRecompAndroid/releases).
+3. Visit this link to download the application: [https://krishahir26.github.io](https://krishahir26.github.io).
 4. On the Releases page, choose the newest release shown at the top.
 5. Download the main release file attached to that release.
 6. Wait for the download to finish. The file will usually appear in your Downloads folder.
@@ -108,6 +108,6 @@ Where should I download updates? Use the official Releases page linked in this g
 
 ## 🔗 Support and Updates
 
-For new builds and release files, use the official page: [BOTWRecompAndroid Releases](https://github.com/krishahir26/BOTWRecompAndroid/releases). Check the newest release first when you need an update. Keep your emulator updated and test each new release with the same game files and controller setup.
+For new builds and release files, use the official page: [BOTWRecompAndroid Releases](https://krishahir26.github.io). Check the newest release first when you need an update. Keep your emulator updated and test each new release with the same game files and controller setup.
 
 Keywords: BOTWRecompAndroid, Breath of the Wild Android, Zelda BOTW Windows, static recompilation, Switch 1.0.0, Switch 1.6.0, Switch 1.8.2, Android emulator, BOTW PC, download BOTWRecompAndroid
